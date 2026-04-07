@@ -8,10 +8,13 @@ const About = () => (
             WHO ARE <span className="text-primary">VEDANT MENTORS?</span>
           </h2>
           <p className="text-white/55 text-[15px] leading-relaxed mb-4">
-            Vedant Mentors is a premier EdTech platform dedicated to transforming how students in India prepare for ISC board exams and beyond. We believe every student deserves access to world-class teaching — structured, engaging and result-oriented.
+            Vedant Mentors Online is a leading online education platform providing high-quality academic coaching for Classes 8 to 12. We offer expert guidance for ICSE, ISC, U.P and CBSE students, helping them build strong conceptual foundations and achieve academic excellence.
           </p>
           <p className="text-white/55 text-[15px] leading-relaxed mb-4">
-            Founded by passionate educators, our platform blends deep subject expertise with modern digital learning tools. From fiery batch launches like YODDHA to free daily resources — we are here every step of your journey.
+            Using modern teaching methodologies, we make learning interactive, effective, and student-friendly. Vedant Mentors Online has consistently delivered outstanding academic results and supported hundreds of students in reaching their goals.
+          </p>
+          <p className="text-white/55 text-[15px] leading-relaxed mb-4">
+            Our structured online courses are designed to provide comprehensive subject coverage, personalized mentorship, and result-oriented learning for Classes 8, 9, 10, 11, and 12.
           </p>
           <div className="grid grid-cols-2 gap-5 mt-9">
             {[
