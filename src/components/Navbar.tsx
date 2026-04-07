@@ -1,8 +1,8 @@
 const Navbar = () => (
   <nav className="fixed top-[18px] left-1/2 -translate-x-1/2 z-50 w-[calc(100%-60px)] max-w-[1100px]">
     <div className="bg-dark/[0.92] backdrop-blur-xl rounded-[60px] px-7 py-3 flex items-center justify-between border border-primary/25 shadow-[0_8px_32px_rgba(0,0,0,0.4)]">
-      <a href="#" className="font-display text-[22px] text-primary-foreground tracking-wide flex items-center gap-2 no-underline">
-        VEDANT <span className="text-primary">Mentors</span>
+      <a href="#" className="flex items-center gap-2 no-underline">
+        <img src="https://i.postimg.cc/2L3jmbh5/Vedant-Mentors-App0.png" alt="Vedant Mentors" className="h-10 w-auto" />
       </a>
       <ul className="hidden md:flex gap-1 items-center list-none">
         {[
