@@ -1,67 +1,91 @@
-const courses = [
+const courseSections = [
   {
-    cat: "ISC Class 11th",
-    name: "YODDHA 2027 — Supreme Batch",
-    desc: "The ultimate warrior batch for ISC Class 11th students. Full syllabus coverage with live classes, doubt sessions & tests.",
-    price: "₹5,999",
-    badge: "⭐ SUPREME",
-    image: "https://i.postimg.cc/34s13cw2/SUPREME_BATCH_(5).png",
-    link: "https://www.vedantlearning.in/courses/815075",
+    title: "ISC 11TH - SCIENCE YODDHA BATCH 2027",
+    courses: [
+      {
+        cat: "ISC Class 11th Science",
+        name: "YODDHA 2027 — Supreme 2.0 Batch",
+        desc: "The ultimate warrior batch for ISC Class 11th Science students with full syllabus coverage, live classes, doubt sessions and tests.",
+        price: "₹8,999",
+        badge: "⭐ SUPREME 2.0",
+        image: "https://i.postimg.cc/34s13cw2/SUPREME_BATCH_(5).png",
+        link: "https://www.vedantlearning.in/courses/815075",
+      },
+      {
+        cat: "ISC Class 11th Science",
+        name: "YODDHA 2027 — Pro 2.0 Batch",
+        desc: "A focused pro-level batch for ISC Class 11th Science with core concepts, practice sheets and strategic guidance.",
+        price: "₹5,999",
+        badge: "PRO 2.0",
+        image: "https://i.postimg.cc/vDnX0bqZ/PRO_BATCH_(4).png",
+        link: "https://www.vedantlearning.in/courses/812503",
+      },
+    ],
   },
   {
-    cat: "ISC Class 11th",
-    name: "YODDHA 2027 — Pro Batch",
-    desc: "A focused pro-level batch for ISC Class 11th. Core concepts, practice sheets, and strategic guidance.",
-    price: "₹3,999",
-    badge: "PRO",
-    image: "https://i.postimg.cc/vDnX0bqZ/PRO_BATCH_(4).png",
-    link: "https://www.vedantlearning.in/courses/812503",
+    title: "ISC 11TH - COMMERCE TITANS BATCH 2027",
+    courses: [
+      {
+        cat: "ISC Class 11th Commerce",
+        name: "Titans Full Batch",
+        desc: "Complete ISC Class 11 Commerce preparation for Accounts, Economics and Business Studies.",
+        price: "VEDANT500",
+        badge: "TITANS",
+        image: "https://i.postimg.cc/SjbPYxKJ/TITANS-ACCOUNTS-ECONOMICS-AND-BUSINESS-STUDIES.png",
+        link: "https://www.vedantlearning.in/courses/829947?mainCategory=0&subCatList=%5B365650%5D",
+      },
+      {
+        cat: "ISC Class 11th Commerce",
+        name: "Titans Accounts Batch Only",
+        desc: "Dedicated Accounts preparation batch for ISC Class 11 Commerce students.",
+        price: "VEDANT500",
+        badge: "ACCOUNTS",
+        image: "https://i.postimg.cc/Hj1N8kLx/TITANS-(1)-ACCOUNTS.png",
+        link: "https://www.vedantlearning.in/courses/829957?mainCategory=0&subCatList=%5B365650%5D",
+      },
+      {
+        cat: "ISC Class 11th Commerce",
+        name: "Titans Economics Batch Only",
+        desc: "Subject-focused Economics batch for Class 11 Commerce students.",
+        price: "Enroll Now",
+        badge: "ECONOMICS",
+        image: "https://i.postimg.cc/JtCFHzhs/TITANS-(2)-ECONOMICS.png",
+        link: "https://www.vedantlearning.in/courses/829958?mainCategory=0&subCatList=%5B365650%5D",
+      },
+      {
+        cat: "ISC Class 11th Commerce",
+        name: "Titans Business Studies Batch Only",
+        desc: "Subject-focused Business Studies batch for Class 11 Commerce students.",
+        price: "Enroll Now",
+        badge: "BUSINESS",
+        image: "https://i.postimg.cc/YjNs6B4t/TITANS-(3)-BUSINESS.png",
+        link: "https://www.vedantlearning.in/courses/829962?mainCategory=0&subCatList=%5B365650%5D",
+      },
+    ],
   },
   {
-    cat: "ICSE Class 10th",
-    name: "Rankers Basic — ICSE Class 10",
-    desc: "ICSE Class 10 Rankers Basic Course — structured preparation for board success.",
-    price: "₹3,999",
-    badge: "RANKERS",
-    image: "",
-    link: "https://saviouroficse.in/courses/74-rankers-basic",
+    title: "ICSE CLASS 10TH - RANKERS 2027",
+    courses: [
+      {
+        cat: "ICSE Class 10th",
+        name: "Rankers Basic — ICSE Class 10",
+        desc: "ICSE Class 10 Rankers Basic Course — structured preparation for board success.",
+        price: "₹4,499",
+        badge: "RANKERS BASIC",
+        image: "https://i.postimg.cc/fkL7k7fX/RANKERS-BASIC.jpg",
+        link: "https://saviouroficse.in/courses/74-rankers-basic",
+      },
+      {
+        cat: "ICSE Class 10th",
+        name: "Rankers PRO — ICSE Class 10",
+        desc: "ICSE Class 10 Rankers PRO Course — advanced preparation with in-depth coverage.",
+        price: "₹8,499",
+        badge: "RANKERS PRO",
+        image: "https://i.postimg.cc/CBvjmdSS/RANKERS-PRO.png",
+        link: "https://saviouroficse.in/courses/75-rankers-pro",
+      },
+    ],
   },
-  {
-    cat: "ICSE Class 10th",
-    name: "Rankers PRO — ICSE Class 10",
-    desc: "ICSE Class 10 Rankers PRO Course — advanced preparation with in-depth coverage.",
-    price: "₹7,499",
-    badge: "PRO",
-    image: "",
-    link: "https://saviouroficse.in/courses/75-rankers-pro",
-  },
-  {
-    cat: "ICSE Class 9th",
-    name: "Champions Basic — ICSE Class 9",
-    desc: "ICSE Class 9 Champions Basic Course — build a strong foundation early.",
-    price: "₹3,999",
-    badge: "CHAMPIONS",
-    image: "",
-    link: "https://saviouroficse.in/courses/77-champions-basic",
-  },
-  {
-    cat: "ICSE Class 9th",
-    name: "Champions PRO — ICSE Class 9",
-    desc: "ICSE Class 9 Champions PRO Course — comprehensive and advanced preparation.",
-    price: "₹7,499",
-    badge: "PRO",
-    image: "",
-    link: "https://saviouroficse.in/courses/78-champions-pro",
-  },
-];
-
-const placeholderGradients = [
-  "bg-[linear-gradient(135deg,#1a0800,#3d1200,#ff9d00)]",
-  "bg-[linear-gradient(135deg,#0a0a2e,#1a1a5e,#3030aa)]",
-  "bg-[linear-gradient(135deg,#001a0d,#003d1a,#00aa44)]",
-  "bg-[linear-gradient(135deg,#1a1000,#3d2a00,#cc8800)]",
-  "bg-[linear-gradient(135deg,#1a0006,#3d0012,#cc0033)]",
-  "bg-[linear-gradient(135deg,#001a1a,#003d3d,#00aaaa)]",
 ];
 
 const PaidCourses = () => (
@@ -78,14 +102,19 @@ const PaidCourses = () => (
           Structured, result-driven batches crafted by top educators. Pick your battle plan and conquer your exams.
         </p>
       </div>
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-        {courses.map((c, i) => (
-          <div
-            key={c.name}
-            className="bg-dark2 border border-primary/[0.12] rounded-[18px] overflow-hidden transition-all duration-300 hover:-translate-y-1.5 hover:border-primary/50 hover:shadow-[0_20px_48px_rgba(255,157,0,0.15)]"
-          >
-            {c.image ? (
-              <div className="h-40 overflow-hidden relative">
+      <div className="space-y-14">
+        {courseSections.map((section) => (
+          <div key={section.title}>
+            <h3 className="font-display text-[clamp(28px,4vw,42px)] text-primary-foreground tracking-wide mb-6 border-l-4 border-primary pl-4">
+              {section.title}
+            </h3>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              {section.courses.map((c) => (
+                <div
+                  key={c.name}
+                  className="bg-dark2 border border-primary/[0.12] rounded-[18px] overflow-hidden transition-all duration-300 hover:-translate-y-1.5 hover:border-primary/50 hover:shadow-[0_20px_48px_hsl(var(--primary)/0.15)]"
+                >
+                  <div className="h-40 overflow-hidden relative bg-secondary">
                 <img
                   src={c.image}
                   alt={c.name}
@@ -94,18 +123,8 @@ const PaidCourses = () => (
                 <span className="absolute top-3.5 left-3.5 bg-primary text-primary-foreground text-[11px] font-bold px-3 py-1 rounded-[20px] tracking-wide">
                   {c.badge}
                 </span>
-              </div>
-            ) : (
-              <div
-                className={`h-40 flex items-center justify-center relative overflow-hidden font-display text-[44px] text-white/[0.08] tracking-[4px] ${placeholderGradients[i % placeholderGradients.length]}`}
-              >
-                {c.badge}
-                <span className="absolute top-3.5 left-3.5 bg-primary text-primary-foreground text-[11px] font-bold px-3 py-1 rounded-[20px] tracking-wide">
-                  {c.badge}
-                </span>
-              </div>
-            )}
-            <div className="p-[22px]">
+                  </div>
+                  <div className="p-[22px]">
               <div className="text-[11px] text-primary font-bold uppercase tracking-wider mb-2">
                 {c.cat}
               </div>
@@ -128,6 +147,9 @@ const PaidCourses = () => (
                   View Details
                 </a>
               </div>
+            </div>
+                </div>
+              ))}
             </div>
           </div>
         ))}

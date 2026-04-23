@@ -1,8 +1,7 @@
 const freeItems = [
-  { icon: "📐", tag: "Mathematics", name: "ISC Maths Class 11 — Basics Crash Course", desc: "Foundational concepts covering Sets, Relations, Trigonometry, and more.", bg: "bg-[linear-gradient(135deg,#e8f5e9,#c8e6c9)]", btn: "Access Now" },
-  { icon: "⚗️", tag: "Chemistry", name: "Chemistry Formula Bank — Class 11 & 12", desc: "All key formulas, equations and reaction mechanisms compiled in one downloadable PDF.", bg: "bg-[linear-gradient(135deg,#fff3e0,#ffe0b2)]", btn: "Download" },
-  { icon: "🔬", tag: "Physics", name: "Physics Concept Videos — Mechanics Module", desc: "10-video free series covering Newton's Laws, Motion, and Energy.", bg: "bg-[linear-gradient(135deg,#e3f2fd,#bbdefb)]", btn: "Watch Now" },
-  { icon: "📝", tag: "Biology", name: "Biology Short Notes — Class 12 Board Focus", desc: "Concise, examiner-focused notes for all major Biology chapters.", bg: "bg-[linear-gradient(135deg,#fce4ec,#f8bbd0)]", btn: "Download" },
+  { tag: "ICSE Class 10th", name: "Previous Year Questions", desc: "Board-focused previous year question series for ICSE Class 10 preparation.", image: "https://i.postimg.cc/8jKTN6mr/PREVIOUS-YEARS-QUESTION.jpg", btn: "Watch Now", link: "https://youtube.com/playlist?list=PLs8Zf50Ft0zmqWZ8pd27iS0X9SKwwU0BQ&si=wDzVm5ydL_2aOcwn" },
+  { tag: "ICSE Class 10th", name: "Most Expected Questions", desc: "High-priority expected questions playlist for final board revision.", image: "https://i.postimg.cc/8jKTN6mr/PREVIOUS-YEARS-QUESTION.jpg", btn: "Watch Now", link: "https://youtube.com/playlist?list=PLs8Zf50Ft0znsvHKrlAFyABtKGB_6YHfd&si=OXb7hOJ3hKpqB-IK" },
+  { tag: "ICSE Class 10th", name: "Multiple Choice Questions", desc: "MCQ practice playlist designed for quick concept checks and exam confidence.", image: "https://i.postimg.cc/mcLT3yj6/MULTIPLE-CHOICE-QUESTIONS.jpg", btn: "Watch Now", link: "https://youtube.com/playlist?list=PLs8Zf50Ft0znGw1_VWgHWw35D1J5jw5AB&si=c8qI8A3EnEmW67Rl" },
 ];
 
 const FreeCourses = () => (
@@ -15,17 +14,19 @@ const FreeCourses = () => (
         </h2>
         <p className="text-muted-foreground text-[15px] max-w-[520px] mx-auto leading-relaxed">Start your journey without spending a rupee. Quality content, zero cost.</p>
       </div>
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
         {freeItems.map((f) => (
           <div key={f.name} className="bg-card rounded-[18px] overflow-hidden border-[1.5px] border-foreground/[0.06] transition-all duration-300 shadow-[0_2px_16px_rgba(0,0,0,0.05)] hover:-translate-y-1 hover:shadow-[0_12px_40px_rgba(29,185,84,0.15)] hover:border-accent">
-            <div className={`h-[140px] flex items-center justify-center text-[40px] ${f.bg}`}>{f.icon}</div>
+            <div className="h-[170px] overflow-hidden bg-muted">
+              <img src={f.image} alt={f.name} className="w-full h-full object-cover" />
+            </div>
             <div className="p-[18px]">
               <span className="inline-block bg-accent/10 text-accent-dark text-[11px] font-bold px-2.5 py-[3px] rounded-[20px] tracking-wide uppercase mb-2">{f.tag}</span>
               <div className="text-[16px] font-bold text-foreground mb-1.5 leading-snug">{f.name}</div>
               <p className="text-[13px] text-muted-foreground mb-4 leading-relaxed">{f.desc}</p>
               <div className="flex items-center justify-between">
                 <span className="font-display text-[22px] text-accent">FREE</span>
-                <button className="bg-accent text-accent-foreground border-none px-[22px] py-[9px] rounded-[30px] text-[13px] font-semibold cursor-pointer transition-all duration-300 hover:bg-accent-dark">{f.btn}</button>
+                <a href={f.link} target="_blank" rel="noopener noreferrer" className="bg-accent text-accent-foreground no-underline px-[22px] py-[9px] rounded-[30px] text-[13px] font-semibold transition-all duration-300 hover:bg-accent-dark">{f.btn}</a>
               </div>
             </div>
           </div>

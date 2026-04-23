@@ -18,10 +18,10 @@ const About = () => (
           </p>
           <div className="grid grid-cols-2 gap-5 mt-9">
             {[
-              { num: "10K+", label: "Students Trained" },
-              { num: "50+", label: "Expert Courses" },
+              { num: "15 Lakh+", label: "Students" },
+              { num: "20+", label: "Expert Courses" },
+              { num: "900+", label: "Videos" },
               { num: "6+", label: "Years Experience" },
-              { num: "98%", label: "Result Rate" },
             ].map((s) => (
               <div key={s.label} className="bg-primary/[0.08] border border-primary/20 rounded-[14px] p-[22px]">
                 <div className="font-display text-[38px] text-primary leading-none">{s.num}</div>
@@ -36,7 +36,7 @@ const About = () => (
           </div>
           <p className="text-white/55 text-[15px] leading-relaxed mt-4">We are warriors of education. Every class, every test, every doubt — solved together.</p>
           <div className="flex flex-wrap gap-2.5 mt-6">
-            {["📚 ISC Board", "🏅 Top Faculty", "🔴 Live Classes", "📊 Test Series", "🤝 Doubt Support", "📱 Mobile Friendly", "🎯 Result Focused", "🆓 Free Resources"].map((tag) => (
+            {["📚 ISC Board", "📘 ICSE Board", "🎓 CBSE Board", "🏅 Top Faculty", "🔴 Live Classes", "📊 Test Series", "🤝 Doubt Support", "📱 Mobile Friendly", "🎯 Result Focused", "🆓 Free Resources"].map((tag) => (
               <span key={tag} className="bg-white/[0.06] text-white/70 px-4 py-2 rounded-[30px] text-[13px] border border-white/10">{tag}</span>
             ))}
           </div>

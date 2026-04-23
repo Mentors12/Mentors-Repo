@@ -1,10 +1,11 @@
 const reviews = [
-  { stars: 5, text: "YODDHA Supreme Batch completely changed my approach to ISC exams. The live sessions are incredibly engaging and the test series is spot on. Scored 94% in my boards!", name: "Aryan Sharma", course: "YODDHA 2026 — Supreme Batch", initial: "A" },
-  { stars: 5, text: "The Chemistry Formula Bank (free resource) alone saved my boards. These teachers genuinely care. The Pro Batch is totally worth every rupee — structured and focused.", name: "Priya Mehta", course: "YODDHA 2026 — Pro Batch", initial: "P" },
-  { stars: 5, text: "Joined the Telegram community first — free content was so good I upgraded to the paid batch. Best decision of my Class 11. The doubt sessions are pure gold!", name: "Rishi Gupta", course: "Math Conqueror Batch", initial: "R" },
-  { stars: 4, text: "Physics + Chemistry Mega Batch is incredibly comprehensive. I was weak in Phy earlier but now I can tackle any problem. The recorded videos are always available for revision.", name: "Sneha Verma", course: "Physics + Chemistry Mega Batch", initial: "S" },
-  { stars: 5, text: "The 1-on-1 Elite mentorship was a game-changer for me. Having a personal mentor review my progress every week gave me the confidence I needed for the boards.", name: "Kabir Singh", course: "Vedant Elite — 1-on-1", initial: "K" },
-  { stars: 5, text: "I followed the YouTube channel before joining. The free Biology notes are incredible. Vedant Mentors believes in giving first. Absolutely trust this platform!", name: "Tanya Bose", course: "Free Resources + Pro Batch", initial: "T" },
+  { stars: 5, text: "BackBenchers 2.0 One Shot Series on YouTube made last-minute revision simple, fast and confidence-building.", name: "YouTube Student", course: "BackBenchers 2.0 One Shot Series", initial: "B" },
+  { stars: 5, text: "Boards Saviours Batch 2026 on the app gave clear lectures, regular practice and proper exam direction.", name: "App Student", course: "Boards Saviours Batch 2026", initial: "S" },
+  { stars: 5, text: "Boards Saviours Batch 2026 helped me stay consistent with chapter-wise planning and doubt support.", name: "ICSE Student", course: "Boards Saviours Batch 2026", initial: "I" },
+  { stars: 5, text: "Boards Saviours Batch 2026 is perfect for serious board preparation with structured notes and tests.", name: "Board Aspirant", course: "Boards Saviours Batch 2026", initial: "A" },
+  { stars: 5, text: "Boards Saviours Batch 2026 on the app made every subject easier to revise before exams.", name: "Class 10 Student", course: "Boards Saviours Batch 2026", initial: "C" },
+  { stars: 5, text: "Sure Shot Sample Paper on the app gave me exam-level practice and helped me understand important question patterns.", name: "Practice Student", course: "Sure Shot Sample Paper", initial: "P" },
+  { stars: 5, text: "Previous Year Questions Series on YouTube helped me revise smartly and understand how board questions are asked.", name: "YouTube Learner", course: "Previous Year Questions Series", initial: "Y" },
 ];
 
 const Reviews = () => (
