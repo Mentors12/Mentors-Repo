@@ -1,6 +1,6 @@
 const freeItems = [
   { tag: "ICSE Class 10th", name: "Previous Year Questions", desc: "Board-focused previous year question series for ICSE Class 10 preparation.", image: "https://i.postimg.cc/8jKTN6mr/PREVIOUS-YEARS-QUESTION.jpg", btn: "Watch Now", link: "https://youtube.com/playlist?list=PLs8Zf50Ft0zmqWZ8pd27iS0X9SKwwU0BQ&si=wDzVm5ydL_2aOcwn" },
-  { tag: "ICSE Class 10th", name: "Most Expected Questions", desc: "High-priority expected questions playlist for final board revision.", image: "https://i.postimg.cc/8jKTN6mr/PREVIOUS-YEARS-QUESTION.jpg", btn: "Watch Now", link: "https://youtube.com/playlist?list=PLs8Zf50Ft0znsvHKrlAFyABtKGB_6YHfd&si=OXb7hOJ3hKpqB-IK" },
+  { tag: "ICSE Class 10th", name: "Most Expected Questions", desc: "High-priority expected questions playlist for final board revision.", image: "https://i.postimg.cc/Z5ZnPP9H/MOST-EXPECTED-QUESTION.jpg", btn: "Watch Now", link: "https://youtube.com/playlist?list=PLs8Zf50Ft0znsvHKrlAFyABtKGB_6YHfd&si=OXb7hOJ3hKpqB-IK" },
   { tag: "ICSE Class 10th", name: "Multiple Choice Questions", desc: "MCQ practice playlist designed for quick concept checks and exam confidence.", image: "https://i.postimg.cc/mcLT3yj6/MULTIPLE-CHOICE-QUESTIONS.jpg", btn: "Watch Now", link: "https://youtube.com/playlist?list=PLs8Zf50Ft0znGw1_VWgHWw35D1J5jw5AB&si=c8qI8A3EnEmW67Rl" },
 ];
 
