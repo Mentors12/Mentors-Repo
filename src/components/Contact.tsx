@@ -14,7 +14,7 @@ const Contact = () => (
           <p className="text-white/45 text-[15px] leading-relaxed mb-8">Whether you need help choosing a batch, have technical issues, or want to partner with us — our team is ready.</p>
           <div className="flex flex-col gap-4">
             {[
-              { icon: "📧", label: "Email Us", value: "hello@vedantmentors.com" },
+              { icon: "📧", label: "Email Us", value: "vedantmentors@gmail.com", href: "mailto:vedantmentors@gmail.com" },
               { icon: "💬", label: "Enrollment & Support", value: "+91 91960 14107 / +91 91960 19535" },
               { icon: "✈️", label: "Telegram", value: "@VedantMentors" },
               { icon: "📍", label: "Location", value: "Kanpur, Uttar Pradesh" },
@@ -23,7 +23,11 @@ const Contact = () => (
                 <span className="text-[22px]">{c.icon}</span>
                 <div>
                   <div className="text-[12px] text-white/35 uppercase tracking-wider">{c.label}</div>
-                  <div className="text-[15px] font-semibold text-primary-foreground mt-0.5">{c.value}</div>
+                  {c.href ? (
+                    <a href={c.href} className="text-[15px] font-semibold text-primary-foreground mt-0.5 no-underline hover:text-primary">{c.value}</a>
+                  ) : (
+                    <div className="text-[15px] font-semibold text-primary-foreground mt-0.5">{c.value}</div>
+                  )}
                 </div>
               </div>
             ))}
@@ -52,9 +56,9 @@ const Contact = () => (
             <label className="block text-[13px] font-semibold text-white/55 mb-2 uppercase tracking-wide">Message</label>
             <textarea className="w-full bg-white/[0.05] border border-white/[0.12] rounded-[10px] px-4 py-[13px] text-primary-foreground font-sans text-[14px] outline-none transition-all duration-200 focus:border-primary focus:bg-primary/[0.06] min-h-[110px] resize-y" />
           </div>
-          <button type="submit" className="w-full bg-primary text-primary-foreground border-none py-3.5 rounded-xl text-[15px] font-bold cursor-pointer font-sans transition-all duration-300 tracking-wide hover:bg-primary-dark hover:-translate-y-0.5">
-            🚀 Send Message
-          </button>
+          <a href="mailto:vedantmentors@gmail.com" className="block w-full bg-primary text-primary-foreground no-underline text-center py-3.5 rounded-xl text-[15px] font-bold font-sans transition-all duration-300 tracking-wide hover:bg-primary-dark hover:-translate-y-0.5">
+            📧 Send Mail
+          </a>
         </form>
       </div>
     </div>
