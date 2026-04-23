@@ -15,9 +15,9 @@ const Contact = () => (
           <div className="flex flex-col gap-4">
             {[
               { icon: "📧", label: "Email Us", value: "hello@vedantmentors.com" },
-              { icon: "💬", label: "WhatsApp", value: "+91 XXXXX XXXXX" },
+              { icon: "💬", label: "Enrollment & Support", value: "+91 91960 14107 / +91 91960 19535" },
               { icon: "✈️", label: "Telegram", value: "@VedantMentors" },
-              { icon: "📍", label: "Location", value: "Lucknow, Uttar Pradesh" },
+              { icon: "📍", label: "Location", value: "Kanpur, Uttar Pradesh" },
             ].map((c) => (
               <div key={c.label} className="flex items-center gap-4 bg-white/[0.04] border border-white/[0.08] rounded-xl p-4 transition-all duration-200 hover:border-primary hover:bg-primary/[0.08] cursor-pointer">
                 <span className="text-[22px]">{c.icon}</span>
