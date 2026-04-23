@@ -114,11 +114,11 @@ const PaidCourses = () => (
                   key={c.name}
                   className="bg-dark2 border border-primary/[0.12] rounded-[18px] overflow-hidden transition-all duration-300 hover:-translate-y-1.5 hover:border-primary/50 hover:shadow-[0_20px_48px_hsl(var(--primary)/0.15)]"
                 >
-                  <div className="h-40 overflow-hidden relative bg-secondary">
+                  <div className="aspect-video overflow-hidden relative bg-secondary">
                 <img
                   src={c.image}
                   alt={c.name}
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-contain"
                 />
                 <span className="absolute top-3.5 left-3.5 bg-primary text-primary-foreground text-[11px] font-bold px-3 py-1 rounded-[20px] tracking-wide">
                   {c.badge}

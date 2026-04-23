@@ -17,8 +17,8 @@ const FreeCourses = () => (
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
         {freeItems.map((f) => (
           <div key={f.name} className="bg-card rounded-[18px] overflow-hidden border-[1.5px] border-foreground/[0.06] transition-all duration-300 shadow-[0_2px_16px_rgba(0,0,0,0.05)] hover:-translate-y-1 hover:shadow-[0_12px_40px_rgba(29,185,84,0.15)] hover:border-accent">
-            <div className="h-[170px] overflow-hidden bg-muted">
-              <img src={f.image} alt={f.name} className="w-full h-full object-cover" />
+            <div className="aspect-video overflow-hidden bg-muted">
+              <img src={f.image} alt={f.name} className="w-full h-full object-contain" />
             </div>
             <div className="p-[18px]">
               <span className="inline-block bg-accent/10 text-accent-dark text-[11px] font-bold px-2.5 py-[3px] rounded-[20px] tracking-wide uppercase mb-2">{f.tag}</span>
