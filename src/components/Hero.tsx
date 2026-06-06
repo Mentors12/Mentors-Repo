@@ -1,5 +1,5 @@
 const Hero = () => (
-  <section className="min-h-screen bg-[linear-gradient(135deg,#0D0D0D_0%,#1a0a00_40%,#2d1200_70%,#0D0D0D_100%)] relative flex items-center justify-center text-center overflow-hidden px-5 pt-[120px] pb-20">
+  <section className="min-h-[100svh] bg-[linear-gradient(135deg,#0D0D0D_0%,#1a0a00_40%,#2d1200_70%,#0D0D0D_100%)] relative flex items-center justify-center text-center overflow-hidden px-5 pt-[110px] pb-12 sm:pb-20">
     <div className="absolute inset-0 bg-[linear-gradient(rgba(255,107,26,0.06)_1px,transparent_1px),linear-gradient(90deg,rgba(255,107,26,0.06)_1px,transparent_1px)] bg-[size:50px_50px]" />
     <div className="absolute w-[600px] h-[600px] bg-[radial-gradient(circle,rgba(255,107,26,0.25)_0%,transparent_70%)] top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none" />
 
@@ -27,7 +27,7 @@ const Hero = () => (
         </a>
       </div>
 
-      <div className="flex justify-center gap-12 mt-16 animate-fade-up-4 flex-wrap">
+      <div className="flex justify-center gap-6 sm:gap-12 mt-10 sm:mt-16 animate-fade-up-4 flex-wrap">
         {[
           { num: "15 Lakh+", label: "Students" },
           { num: "10K+", label: "Enrolled" },
@@ -35,9 +35,9 @@ const Hero = () => (
           { num: "900+", label: "Videos" },
           { num: "6+", label: "Years" },
         ].map((s) => (
-          <div key={s.label} className="text-center">
-            <div className="font-display text-[42px] text-primary leading-none">{s.num}</div>
-            <div className="text-[12px] text-white/50 tracking-wider uppercase mt-1">{s.label}</div>
+          <div key={s.label} className="text-center min-w-[80px]">
+            <div className="font-display text-[28px] sm:text-[42px] text-primary leading-none">{s.num}</div>
+            <div className="text-[11px] sm:text-[12px] text-white/50 tracking-wider uppercase mt-1">{s.label}</div>
           </div>
         ))}
       </div>
