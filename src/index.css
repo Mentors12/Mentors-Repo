@@ -68,3 +68,14 @@
 .animate-fade-up-2 { animation: fadeUp 1s 0.2s ease both; }
 .animate-fade-up-3 { animation: fadeUp 1s 0.3s ease both; }
 .animate-fade-up-4 { animation: fadeUp 1s 0.4s ease both; }
+
+@keyframes marqueeLeft {
+  from { transform: translateX(0); }
+  to { transform: translateX(-33.333%); }
+}
+@keyframes marqueeRight {
+  from { transform: translateX(-33.333%); }
+  to { transform: translateX(0); }
+}
+.animate-marquee-left { animation: marqueeLeft 30s linear infinite; }
+.animate-marquee-right { animation: marqueeRight 30s linear infinite; }
