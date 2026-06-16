@@ -28,11 +28,11 @@ const communities = [
   },
   {
     title: "ICSE Class 9th",
-    comingSoon: true,
+    comingSoon: false,
     links: [
-      { icon: "💬", name: "WhatsApp", btn: "Coming Soon", href: "#", btnBg: "bg-muted-foreground", hoverColor: "" },
-      { icon: "✈️", name: "Telegram", btn: "Coming Soon", href: "#", btnBg: "bg-muted-foreground", hoverColor: "" },
-      { icon: "📸", name: "Instagram", btn: "Coming Soon", href: "#", btnBg: "bg-muted-foreground", hoverColor: "" },
+      { icon: "💬", name: "WhatsApp", btn: "Join Channel", href: "https://whatsapp.com/channel/0029VbCEKhn6buMNuOvxuY3H", btnBg: "bg-[#25d366]", hoverColor: "hover:border-[#25d366] hover:shadow-[0_14px_40px_rgba(37,211,102,0.2)]" },
+      { icon: "✈️", name: "Telegram", btn: "Join Channel", href: "https://t.me/VedantmentorsICSE9th", btnBg: "bg-[#29b6f6]", hoverColor: "hover:border-[#29b6f6] hover:shadow-[0_14px_40px_rgba(41,182,246,0.2)]" },
+      { icon: "📸", name: "Instagram", btn: "Follow Us", href: "https://www.instagram.com/vedantmentors/", btnBg: "bg-[linear-gradient(135deg,#e1306c,#833ab4)]", hoverColor: "hover:border-[#e1306c] hover:shadow-[0_14px_40px_rgba(225,48,108,0.2)]" },
     ],
   },
 ];
