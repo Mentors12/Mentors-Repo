@@ -3,6 +3,7 @@ import Hero from "@/components/Hero";
 import MarqueeStrip from "@/components/MarqueeStrip";
 import PaidCourses from "@/components/PaidCourses";
 import FreeCourses from "@/components/FreeCourses";
+import DownloadApp from "@/components/DownloadApp";
 import YouTube from "@/components/YouTube";
 import Social from "@/components/Social";
 import About from "@/components/About";
@@ -17,6 +18,7 @@ const Index = () => (
     <MarqueeStrip />
     <PaidCourses />
     <FreeCourses />
+    <DownloadApp />
     <YouTube />
     <Social />
     <About />
