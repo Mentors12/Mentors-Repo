@@ -19,19 +19,19 @@ const apps = [
 ];
 
 const DownloadApp = () => (
-  <section id="download" className="py-20 bg-dark relative overflow-hidden">
+  <section id="download" className="py-20 bg-primary relative overflow-hidden">
     {/* Decorative background elements */}
-    <div className="absolute top-0 left-0 w-full h-full opacity-5 pointer-events-none">
-      <div className="absolute top-10 left-10 w-64 h-64 bg-primary rounded-full blur-[100px]" />
-      <div className="absolute bottom-10 right-10 w-64 h-64 bg-primary rounded-full blur-[100px]" />
+    <div className="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none">
+      <div className="absolute top-10 left-10 w-64 h-64 bg-white rounded-full blur-[100px]" />
+      <div className="absolute bottom-10 right-10 w-64 h-64 bg-white rounded-full blur-[100px]" />
     </div>
 
     <div className="container relative z-10">
       <div className="text-center mb-12">
-        <h2 className="font-display text-4xl sm:text-5xl text-white mb-4 tracking-wide">
+        <h2 className="font-display text-4xl sm:text-5xl text-dark mb-4 tracking-wide">
           DOWNLOAD THE APP
         </h2>
-        <p className="text-white/60 text-base sm:text-lg max-w-xl mx-auto">
+        <p className="text-dark/70 text-base sm:text-lg max-w-xl mx-auto">
           Get access to courses, tests, and study material on the go. Available on both Android and iOS.
         </p>
       </div>
@@ -42,7 +42,7 @@ const DownloadApp = () => (
           <img
             src="https://i.postimg.cc/4xJJW2wV/APP-VEDANT.png"
             alt="App preview on phone"
-            className="w-full h-auto rounded-2xl shadow-2xl shadow-black/40"
+            className="w-full h-auto rounded-2xl shadow-2xl shadow-black/30"
           />
         </div>
       </div>
@@ -52,7 +52,7 @@ const DownloadApp = () => (
         {apps.map((app) => (
           <div
             key={app.name}
-            className="group relative bg-white/5 border border-white/10 rounded-2xl p-6 sm:p-8 backdrop-blur-sm hover:bg-white/10 transition-all duration-300"
+            className="group relative bg-dark border-2 border-dark2 rounded-2xl p-6 sm:p-8 hover:border-white/20 transition-all duration-300"
           >
             <div className="flex flex-col items-center text-center">
               {/* App Icon */}
@@ -75,8 +75,7 @@ const DownloadApp = () => (
               {/* Download Button */}
               <a href={app.link} target="_blank" rel="noopener noreferrer" className="mt-2">
                 <Button
-                  variant="outline"
-                  className="h-12 px-6 bg-transparent border-white/20 hover:bg-white hover:text-dark transition-all duration-300"
+                  className="h-12 px-6 bg-primary text-white border-0 hover:bg-primary-dark transition-all duration-300"
                 >
                   <img
                     src={app.badge}
