@@ -29,7 +29,7 @@ const DownloadApp = () => (
     <div className="container relative z-10">
       <div className="text-center mb-12">
         <h2 className="font-display text-4xl sm:text-5xl text-white mb-4 tracking-wide">
-          DOWNLOAD THE APP
+          DOWNLOAD <span className="text-primary">THE APP</span>
         </h2>
         <p className="text-white/60 text-base sm:text-lg max-w-xl mx-auto">
           Get access to courses, tests, and study material on the go. Available on both Android and iOS.
@@ -37,8 +37,8 @@ const DownloadApp = () => (
       </div>
 
       {/* Single Phone Image Centered */}
-      <div className="flex justify-center mb-12">
-        <div className="relative max-w-[260px] w-full">
+      <div className="flex justify-center mb-14">
+        <div className="relative max-w-[380px] sm:max-w-[420px] w-full">
           <img
             src="https://i.postimg.cc/4xJJW2wV/APP-VEDANT.png"
             alt="App preview on phone"
@@ -72,18 +72,18 @@ const DownloadApp = () => (
                 </div>
               )}
 
-              {/* Download Button */}
-              <a href={app.link} target="_blank" rel="noopener noreferrer" className="mt-2">
-                <Button
-                  variant="outline"
-                  className="h-12 px-6 bg-transparent border-white/20 hover:bg-white hover:text-dark transition-all duration-300"
-                >
+              {/* Download Button with glowing outline */}
+              <a href={app.link} target="_blank" rel="noopener noreferrer" className="mt-4">
+                <button className="relative inline-flex items-center gap-3 px-7 py-3.5 rounded-xl bg-transparent border-2 border-primary text-white font-medium tracking-wide hover:bg-primary/10 transition-all duration-300 group shadow-[0_0_15px_rgba(251,176,59,0.25)] hover:shadow-[0_0_30px_rgba(251,176,59,0.5)]">
                   <img
-                    src={app.badge}
-                    alt={app.platform === "ios" ? "Download on the App Store" : "Get it on Google Play"}
-                    className="h-8 w-auto"
+                    src={app.icon}
+                    alt={`${app.name} icon`}
+                    className="w-7 h-7 rounded-md object-cover"
                   />
-                </Button>
+                  <span className="text-sm sm:text-base">
+                    {app.platform === "ios" ? "Download on App Store" : "Get it on Google Play"}
+                  </span>
+                </button>
               </a>
             </div>
           </div>
