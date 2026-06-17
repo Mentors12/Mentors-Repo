@@ -25,7 +25,7 @@ const Row = ({ variant, direction }: { variant: "white" | "orange"; direction: "
 
 const MarqueeStrip = () => (
   <section className="relative bg-dark py-6 overflow-hidden">
-    <div className="relative -rotate-[3deg] scale-[1.25] -mx-8 space-y-2">
+    <div className="relative -rotate-[3deg] w-[140%] -ml-[20%] space-y-2">
       <Row variant="white" direction="left" />
       <Row variant="orange" direction="right" />
     </div>
