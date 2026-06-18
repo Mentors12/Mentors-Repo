@@ -46,13 +46,12 @@ const RESULT_IMAGES = [
   "https://i.postimg.cc/vHKWkkk2/49.png",
   "https://i.postimg.cc/pLnDHktb/50.png",
   "https://i.postimg.cc/4xhzgwTZ/51.png",
-  "https://i.postimg.cc/2SB4DTf6/52.png",
 ];
 
 const Row = ({ speed }: { speed: string }) => {
   const items = [...RESULT_IMAGES, ...RESULT_IMAGES];
   return (
-    <div className="relative w-full overflow-hidden">
+    <div className="relative w-full overflow-x-auto no-scrollbar touch-pan-x">
       <div className={`flex gap-5 w-max ${speed} hover:[animation-play-state:paused] py-3`}>
         {items.map((src, i) => (
           <div
@@ -81,8 +80,8 @@ const Results = () => (
       </p>
     </div>
     <div className="space-y-5">
-      <Row speed="animate-scroll-x" />
-      <Row speed="animate-scroll-x-slow" />
+      <Row speed="animate-scroll-x-results" />
+      <Row speed="animate-scroll-x-results-slow" />
     </div>
   </section>
 );

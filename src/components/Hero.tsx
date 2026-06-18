@@ -1,7 +1,20 @@
 const Hero = () => (
-  <section className="min-h-[100svh] bg-[linear-gradient(135deg,#0D0D0D_0%,#1a0a00_40%,#2d1200_70%,#0D0D0D_100%)] relative flex items-center justify-center text-center overflow-hidden px-5 pt-[110px] pb-12 sm:pb-20">
-    <div className="absolute inset-0 bg-[linear-gradient(rgba(255,107,26,0.06)_1px,transparent_1px),linear-gradient(90deg,rgba(255,107,26,0.06)_1px,transparent_1px)] bg-[size:50px_50px]" />
-    <div className="absolute w-[600px] h-[600px] bg-[radial-gradient(circle,rgba(255,107,26,0.25)_0%,transparent_70%)] top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none" />
+  <section className="min-h-[100svh] bg-black relative flex items-center justify-center text-center overflow-hidden px-5 pt-[110px] pb-12 sm:pb-20">
+    {/* Background YouTube video */}
+    <div className="absolute inset-0 overflow-hidden pointer-events-none">
+      <iframe
+        title="Hero background video"
+        src="https://www.youtube.com/embed/sYCYlgK1fR4?autoplay=1&mute=1&controls=0&loop=1&playlist=sYCYlgK1fR4&modestbranding=1&playsinline=1&rel=0&showinfo=0&iv_load_policy=3"
+        allow="autoplay; encrypted-media; picture-in-picture"
+        className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[177.78vh] h-[100vh] min-w-full min-h-full border-0"
+      />
+    </div>
+    {/* Dark veil to keep text readable */}
+    <div className="absolute inset-0 bg-black/55 pointer-events-none" />
+    {/* Reduced-opacity orange tint (kept, just lighter) */}
+    <div className="absolute inset-0 bg-[linear-gradient(135deg,rgba(13,13,13,0.55)_0%,rgba(26,10,0,0.45)_40%,rgba(45,18,0,0.45)_70%,rgba(13,13,13,0.55)_100%)] pointer-events-none" />
+    <div className="absolute inset-0 bg-[linear-gradient(rgba(255,107,26,0.04)_1px,transparent_1px),linear-gradient(90deg,rgba(255,107,26,0.04)_1px,transparent_1px)] bg-[size:50px_50px] pointer-events-none" />
+    <div className="absolute w-[600px] h-[600px] bg-[radial-gradient(circle,rgba(255,107,26,0.18)_0%,transparent_70%)] top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none" />
 
     <div className="relative z-10">
       <div className="inline-flex items-center gap-2 bg-primary/15 border border-primary/40 text-primary-light px-5 py-2 rounded-[50px] text-[13px] font-semibold tracking-wide mb-7 animate-fade-up">
