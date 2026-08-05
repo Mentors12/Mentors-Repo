@@ -28,7 +28,7 @@ const Hero = () => (
       </h1>
 
       <p className="text-white/60 text-[clamp(14px,1.8vw,17px)] max-w-[560px] mx-auto mt-4 mb-9 leading-relaxed font-light animate-fade-up-2">
-        Join thousands of ISC & competitive exam aspirants trained by Vedant Mentors — where warriors are made, not born.
+        Your journey to academic excellence starts here. Join thousands of students growing with Vedant Mentors every day. 🌟
       </p>
 
       <div className="flex gap-3.5 justify-center flex-wrap animate-fade-up-3">
