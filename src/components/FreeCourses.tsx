@@ -4,16 +4,6 @@ const freeItems = [
   { tag: "ICSE Class 10th", name: "Most Expected Questions", desc: "High-priority expected questions playlist for final board revision.", image: "https://i.postimg.cc/Z5ZnPP9H/MOST-EXPECTED-QUESTION.jpg", btn: "Enroll Now", link: "https://youtube.com/playlist?list=PLs8Zf50Ft0znsvHKrlAFyABtKGB_6YHfd&si=Ith6dtWe1BlHs0lR" },
   { tag: "ICSE Class 10th", name: "Multiple Choice Questions", desc: "MCQ practice playlist designed for quick concept checks and exam confidence.", image: "https://i.postimg.cc/wBJ3pWmH/MULTIPLE-CHOICE-QUESTIONS.jpg", btn: "Enroll Now", link: "https://youtube.com/playlist?list=PLs8Zf50Ft0znGw1_VWgHWw35D1J5jw5AB&si=XtS1E7LgYPta_-gx" },
   { tag: "Class 9th, 10th & 11th", name: "Backbenchers Series 2027", desc: "Special series for ICSE/ISC Class 9th, 10th & 11th — built for backbenchers ready to top.", image: "https://i.postimg.cc/mkhMkyK1/ISC-ICSE-SYLLABUS-WILL-BE-TOUGH-(1).png", btn: "Enroll Now", link: FREE_LINK },
-  {
-    tag: "ICSE & ISC 2027",
-    name: "Specimen Paper 2027 by CISCE",
-    desc: "Official CISCE specimen question papers for ICSE Class X and ISC Class XII 2027.",
-    image: "https://i.postimg.cc/0yVWz3kX/RIYA-MAAM-GYAN.png",
-    buttons: [
-      { btn: "Download for ICSE", link: "https://cisce.org/specimen-question-papers-icse-class-x-2027/" },
-      { btn: "Download for ISC", link: "https://cisce.org/specimen-question-papers-isc-class-xii-2027/" },
-    ],
-  },
 ];
 
 const FreeCourses = () => (
@@ -36,21 +26,10 @@ const FreeCourses = () => (
               <span className="inline-block bg-accent/10 text-accent-dark text-[11px] font-bold px-2.5 py-[3px] rounded-[20px] tracking-wide uppercase mb-2">{f.tag}</span>
               <div className="text-[16px] font-bold text-foreground mb-1.5 leading-snug">{f.name}</div>
               <p className="text-[13px] text-muted-foreground mb-4 leading-relaxed">{f.desc}</p>
-              {"buttons" in f ? (
-                <div className="flex flex-col gap-2.5">
-                  <span className="font-display text-[22px] text-accent">FREE</span>
-                  <div className="flex flex-wrap gap-2">
-                    {f.buttons.map((b) => (
-                      <a key={b.btn} href={b.link} target="_blank" rel="noopener noreferrer" className="bg-accent text-accent-foreground no-underline px-[18px] py-[9px] rounded-[30px] text-[13px] font-semibold transition-all duration-300 hover:bg-accent-dark">{b.btn}</a>
-                    ))}
-                  </div>
-                </div>
-              ) : (
-                <div className="flex items-center justify-between">
-                  <span className="font-display text-[22px] text-accent">FREE</span>
-                  <a href={f.link} target="_blank" rel="noopener noreferrer" className="bg-accent text-accent-foreground no-underline px-[22px] py-[9px] rounded-[30px] text-[13px] font-semibold transition-all duration-300 hover:bg-accent-dark">{f.btn}</a>
-                </div>
-              )}
+              <div className="flex items-center justify-between">
+                <span className="font-display text-[22px] text-accent">FREE</span>
+                <a href={f.link} target="_blank" rel="noopener noreferrer" className="bg-accent text-accent-foreground no-underline px-[22px] py-[9px] rounded-[30px] text-[13px] font-semibold transition-all duration-300 hover:bg-accent-dark">{f.btn}</a>
+              </div>
             </div>
           </div>
         ))}
