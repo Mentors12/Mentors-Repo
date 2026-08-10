@@ -12,12 +12,12 @@ import SmartImage from "@/components/SmartImage";
 const FacultyCard = ({ f }: { f: typeof faculty[number] }) => (
   <div className="group glow-ring shrink-0 w-[260px] rounded-[22px] bg-card border border-foreground/10 p-6 flex flex-col items-center text-center shadow-[0_4px_24px_rgba(0,0,0,0.06)]">
     <div className="relative z-10 w-[160px] h-[160px] rounded-full border-[3px] border-primary p-2 overflow-hidden bg-gradient-to-b from-primary/10 to-transparent transition-transform duration-500 group-hover:scale-110">
-      <div className="w-full h-full rounded-full overflow-hidden bg-muted relative">
+      <div className="w-full h-full rounded-full overflow-hidden bg-muted flex items-end justify-center">
         <SmartImage
           src={f.img}
           alt={f.name}
-          wrapperClassName="absolute inset-0"
-          className="w-full h-full object-contain object-bottom scale-[1.18] origin-bottom transition-transform duration-500 group-hover:scale-[1.32]"
+          wrapperClassName="flex items-end justify-center overflow-visible"
+          className="w-[140%] h-[140%] max-w-none object-contain object-bottom transition-transform duration-500 group-hover:scale-125"
         />
       </div>
     </div>
