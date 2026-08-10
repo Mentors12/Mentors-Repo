@@ -1,3 +1,5 @@
+import SmartImage from "@/components/SmartImage";
+
 const RESULT_IMAGES = [
   "https://i.postimg.cc/153HLptt/1.png",
   "https://i.postimg.cc/m2gw0QDr/2.png",
