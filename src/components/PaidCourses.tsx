@@ -1,5 +1,3 @@
-import SmartImage from "@/components/SmartImage";
-
 const courseSections = [
   {
     title: "ISC 11TH - SCIENCE YODDHA BATCH 2027",
@@ -117,10 +115,9 @@ const PaidCourses = () => (
                   className="bg-dark2 border border-primary/[0.12] rounded-[18px] overflow-hidden transition-all duration-300 hover:-translate-y-1.5 hover:border-primary/50 hover:shadow-[0_20px_48px_hsl(var(--primary)/0.15)]"
                 >
                   <div className="aspect-video overflow-hidden relative bg-secondary">
-                <SmartImage
+                <img
                   src={c.image}
                   alt={c.name}
-                  loading="lazy"
                   className="w-full h-full object-contain"
                 />
                 <span className="absolute top-3.5 left-3.5 bg-primary text-primary-foreground text-[11px] font-bold px-3 py-1 rounded-[20px] tracking-wide">

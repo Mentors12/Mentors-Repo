@@ -1,5 +1,3 @@
-import SmartImage from "@/components/SmartImage";
-
 const FREE_LINK = "https://www.vedantlearning.in/courses/796064";
 const freeItems = [
   { tag: "ICSE Class 10th", name: "Previous Year Questions", desc: "Board-focused previous year question series for ICSE Class 10 preparation.", image: "https://i.postimg.cc/y8BxhhJn/PREVIOUS-YEARS-QUESTION.jpg", btn: "Enroll Now", link: "https://youtube.com/playlist?list=PLs8Zf50Ft0zmqWZ8pd27iS0X9SKwwU0BQ&si=ASvlXFBj4MZyjrG2" },
@@ -34,7 +32,7 @@ const FreeCourses = () => (
         {(freeItems as FreeItem[]).map((f) => (
           <div key={f.name} className="bg-card rounded-[18px] overflow-hidden border-[1.5px] border-foreground/[0.06] transition-all duration-300 shadow-[0_2px_16px_rgba(0,0,0,0.05)] hover:-translate-y-1 hover:shadow-[0_12px_40px_rgba(29,185,84,0.15)] hover:border-accent">
             <div className="aspect-video overflow-hidden bg-muted">
-              <SmartImage src={f.image} alt={f.name} loading="lazy" className="w-full h-full object-contain" />
+              <img src={f.image} alt={f.name} className="w-full h-full object-contain" />
             </div>
             <div className="p-[18px]">
               <span className="inline-block bg-accent/10 text-accent-dark text-[11px] font-bold px-2.5 py-[3px] rounded-[20px] tracking-wide uppercase mb-2">{f.tag}</span>
