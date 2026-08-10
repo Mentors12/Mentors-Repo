@@ -1,3 +1,5 @@
+import SmartImage from "@/components/SmartImage";
+
 const RESULT_IMAGES = [
   "https://i.postimg.cc/153HLptt/1.png",
   "https://i.postimg.cc/m2gw0QDr/2.png",
@@ -58,7 +60,7 @@ const Row = ({ speed }: { speed: string }) => {
             key={i}
             className="shrink-0 w-[240px] aspect-square rounded-[18px] overflow-hidden border-2 border-primary/30 bg-card shadow-[0_6px_20px_rgba(0,0,0,0.08)] hover:border-primary transition-all"
           >
-            <img src={src} alt={`Top result ${i + 1}`} loading="lazy" className="w-full h-full object-cover" />
+            <SmartImage src={src} alt={`Top result ${i + 1}`} loading="lazy" className="w-full h-full object-cover" />
           </div>
         ))}
       </div>

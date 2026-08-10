@@ -1,3 +1,5 @@
+import SmartImage from "@/components/SmartImage";
+
 const faculty = [
   { name: "VISHAL SIR", subject: "Physics Faculty", img: "https://i.postimg.cc/Mp4WJbm3/VISHAL-SIR.png" },
   { name: "PRABHAT SIR", subject: "Chemistry Faculty", img: "https://i.postimg.cc/RZ8MxQLW/PRABHAT-SIR-PNG.png" },
@@ -11,9 +13,10 @@ const FacultyCard = ({ f }: { f: typeof faculty[number] }) => (
   <div className="group glow-ring shrink-0 w-[260px] rounded-[22px] bg-card border border-foreground/10 p-6 flex flex-col items-center text-center shadow-[0_4px_24px_rgba(0,0,0,0.06)]">
     <div className="relative z-10 w-[160px] h-[160px] rounded-full border-[3px] border-primary p-2 overflow-hidden bg-gradient-to-b from-primary/10 to-transparent transition-transform duration-500 group-hover:scale-110">
       <div className="w-full h-full rounded-full overflow-hidden bg-muted flex items-end justify-center">
-        <img
+        <SmartImage
           src={f.img}
           alt={f.name}
+          loading="lazy"
           className="w-[140%] h-[140%] object-contain object-bottom transition-transform duration-500 group-hover:scale-125"
         />
       </div>

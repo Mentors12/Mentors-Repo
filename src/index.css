@@ -126,3 +126,36 @@
 
 .no-scrollbar::-webkit-scrollbar { display: none; }
 .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* Image loading skeleton with two sweeping glow lines */
+.img-skeleton {
+  overflow: hidden;
+  background: linear-gradient(180deg, hsl(var(--muted)) 0%, hsl(var(--muted) / 0.6) 100%);
+}
+.img-skeleton .glow-line {
+  position: absolute;
+  top: -60%;
+  height: 220%;
+  width: 90px;
+  transform: rotate(18deg);
+  pointer-events: none;
+  filter: blur(1px);
+}
+.glow-line-1 {
+  left: -30%;
+  background: linear-gradient(90deg, transparent, hsl(var(--primary) / 0.55), transparent);
+  animation: glowSweep 1.6s ease-in-out infinite;
+}
+.glow-line-2 {
+  left: -30%;
+  width: 45px;
+  background: linear-gradient(90deg, transparent, hsl(0 0% 100% / 0.75), transparent);
+  animation: glowSweep 1.6s ease-in-out infinite;
+  animation-delay: 0.35s;
+}
+@keyframes glowSweep {
+  0% { transform: translateX(0) rotate(18deg); opacity: 0; }
+  15% { opacity: 1; }
+  85% { opacity: 1; }
+  100% { transform: translateX(180%) rotate(18deg); opacity: 0; }
+}
