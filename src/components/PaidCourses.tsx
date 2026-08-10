@@ -88,6 +88,8 @@ const courseSections = [
   },
 ];
 
+import SmartImage from "@/components/SmartImage";
+
 const PaidCourses = () => (
   <section id="paid-courses" className="py-[90px] px-6 bg-dark">
     <div className="max-w-[1140px] mx-auto">
@@ -115,7 +117,7 @@ const PaidCourses = () => (
                   className="bg-dark2 border border-primary/[0.12] rounded-[18px] overflow-hidden transition-all duration-300 hover:-translate-y-1.5 hover:border-primary/50 hover:shadow-[0_20px_48px_hsl(var(--primary)/0.15)]"
                 >
                   <div className="aspect-video overflow-hidden relative bg-secondary">
-                <img
+                <SmartImage
                   src={c.image}
                   alt={c.name}
                   className="w-full h-full object-contain"
