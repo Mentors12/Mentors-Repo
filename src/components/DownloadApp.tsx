@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/button";
+import SmartImage from "@/components/SmartImage";
 
 const apps = [
   {
@@ -39,7 +40,7 @@ const DownloadApp = () => (
       {/* Single Phone Image Centered */}
       <div className="flex justify-center mb-14">
         <div className="relative max-w-[380px] sm:max-w-[420px] w-full">
-          <img
+          <SmartImage
             src="https://i.postimg.cc/4xJJW2wV/APP-VEDANT.png"
             alt="App preview on phone"
             className="w-full h-auto rounded-2xl shadow-2xl shadow-black/40"
