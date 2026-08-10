@@ -16,6 +16,8 @@ const freeItems = [
   },
 ];
 
+import SmartImage from "@/components/SmartImage";
+
 type FreeItem = { tag: string; name: string; desc: string; image: string; btn?: string; link?: string; buttons?: { btn: string; link: string }[] };
 
 const FreeCourses = () => (
@@ -32,7 +34,7 @@ const FreeCourses = () => (
         {(freeItems as FreeItem[]).map((f) => (
           <div key={f.name} className="bg-card rounded-[18px] overflow-hidden border-[1.5px] border-foreground/[0.06] transition-all duration-300 shadow-[0_2px_16px_rgba(0,0,0,0.05)] hover:-translate-y-1 hover:shadow-[0_12px_40px_rgba(29,185,84,0.15)] hover:border-accent">
             <div className="aspect-video overflow-hidden bg-muted">
-              <img src={f.image} alt={f.name} className="w-full h-full object-contain" />
+              <SmartImage src={f.image} alt={f.name} className="w-full h-full object-contain" />
             </div>
             <div className="p-[18px]">
               <span className="inline-block bg-accent/10 text-accent-dark text-[11px] font-bold px-2.5 py-[3px] rounded-[20px] tracking-wide uppercase mb-2">{f.tag}</span>
