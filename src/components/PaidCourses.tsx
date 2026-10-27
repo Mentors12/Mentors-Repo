@@ -1,4 +1,6 @@
-const courseSections = [
+type Course = { cat: string; name: string; desc: string; price: string; badge: string; image: string; link?: string; buttons?: { btn: string; link: string }[] };
+
+const courseSections: { title: string; courses: Course[] }[] = [
   {
     title: "ISC 11TH - SCIENCE YODDHA BATCH 2027",
     courses: [
@@ -64,25 +66,31 @@ const courseSections = [
     ],
   },
   {
-    title: "ICSE CLASS 10TH - RANKERS 2027",
+    title: "ICSE CLASS 10TH - ACHIEVERS 2027",
     courses: [
       {
         cat: "ICSE Class 10th",
-        name: "Rankers Basic — ICSE Class 10",
-        desc: "ICSE Class 10 Rankers Basic Course — structured preparation for board success.",
-        price: "₹4,499",
-        badge: "RANKERS BASIC",
-        image: "https://i.postimg.cc/qBc1bjtm/RANKERS-BASIC.jpg",
-        link: "https://saviouroficse.in/courses/74-rankers-basic",
+        name: "ICSE Achievers Pro Batch 2027",
+        desc: "Focused ICSE Class 10 board batch with structured syllabus coverage, practice and mentor support.",
+        price: "₹5,499",
+        badge: "ACHIEVERS PRO",
+        image: "https://i.postimg.cc/qvSjLj9j/ICSE-ACHIEVERS.png",
+        buttons: [
+          { btn: "Buy Now · 91960 19535", link: "https://wa.me/919196019535" },
+          { btn: "Buy Now · 91960 14107", link: "https://wa.me/919196014107" },
+        ],
       },
       {
         cat: "ICSE Class 10th",
-        name: "Rankers PRO — ICSE Class 10",
-        desc: "ICSE Class 10 Rankers PRO Course — advanced preparation with in-depth coverage.",
-        price: "₹8,499",
-        badge: "RANKERS PRO",
-        image: "https://i.postimg.cc/yxKv6SGg/RANKERS-PRO.png",
-        link: "https://saviouroficse.in/courses/75-rankers-pro",
+        name: "ICSE Achievers Infinity Batch 2027",
+        desc: "The full-power Achievers batch — complete ICSE Class 10 preparation with tests, doubt solving and mentorship.",
+        price: "₹9,499",
+        badge: "ACHIEVERS INFINITY",
+        image: "https://i.postimg.cc/DwHBgBt5/ICSE-ACHIEVERS-(1).png",
+        buttons: [
+          { btn: "Buy Now · 91960 14107", link: "https://wa.me/919196014107" },
+          { btn: "Buy Now · 91960 19535", link: "https://wa.me/919196019535" },
+        ],
       },
     ],
   },
@@ -140,14 +148,30 @@ const PaidCourses = () => (
                 <div className="font-display text-[26px] text-primary">
                   {c.price}
                 </div>
-                <a
-                  href={c.link}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="bg-primary text-primary-foreground no-underline px-[22px] py-[9px] rounded-[30px] text-[13px] font-semibold transition-all duration-300 hover:bg-primary-dark"
-                >
-                  View Details
-                </a>
+                {c.buttons ? (
+                  <div className="flex flex-col gap-1.5 items-end">
+                    {c.buttons.map((b) => (
+                      <a
+                        key={b.link}
+                        href={b.link}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="bg-primary text-primary-foreground no-underline px-[16px] py-[8px] rounded-[30px] text-[12px] font-semibold transition-all duration-300 hover:bg-primary-dark whitespace-nowrap"
+                      >
+                        {b.btn}
+                      </a>
+                    ))}
+                  </div>
+                ) : (
+                  <a
+                    href={c.link ?? "#"}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="bg-primary text-primary-foreground no-underline px-[22px] py-[9px] rounded-[30px] text-[13px] font-semibold transition-all duration-300 hover:bg-primary-dark"
+                  >
+                    View Details
+                  </a>
+                )}
               </div>
             </div>
                 </div>
