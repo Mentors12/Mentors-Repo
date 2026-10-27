@@ -13,7 +13,7 @@ const Row = ({ variant, direction }: { variant: "white" | "orange"; direction: "
         className={`flex shrink-0 gap-8 px-6 ${direction === "left" ? "animate-marquee-left" : "animate-marquee-right"}`}
       >
         {items.map((w, i) => (
-          <span key={i} className="font-display tracking-widest text-[16px] sm:text-[22px] flex items-center gap-8">
+          <span key={i} className="font-display tracking-widest text-[clamp(13px,1.3vw,19px)] flex items-center gap-[1.8vw]">
             {w}
             <span className={`inline-block w-1.5 h-1.5 rounded-full ${isOrange ? "bg-white" : "bg-primary"}`} />
           </span>

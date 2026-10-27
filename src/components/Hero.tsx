@@ -4,7 +4,7 @@ const Hero = () => (
     <div className="absolute inset-0 overflow-hidden pointer-events-none">
       <iframe
         title="Hero background video"
-        src="https://www.youtube.com/embed/sYCYlgK1fR4?autoplay=1&mute=1&controls=0&loop=1&playlist=sYCYlgK1fR4&modestbranding=1&playsinline=1&rel=0&showinfo=0&iv_load_policy=3"
+        src="https://www.youtube.com/embed/sYCYlgK1fR4?autoplay=1&mute=1&controls=0&loop=1&playlist=sYCYlgK1fR4&modestbranding=1&playsinline=1&rel=0&showinfo=0&iv_load_policy=3&cc_load_policy=0&cc_lang_pref=en&hl=en&fs=0&disablekb=1"
         allow="autoplay; encrypted-media; picture-in-picture"
         className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[177.78vh] h-[100vh] min-w-full min-h-full border-0"
       />
@@ -21,7 +21,7 @@ const Hero = () => (
         🎯 India's Trusted Mentorship Platform
       </div>
 
-      <h1 className="font-display text-[clamp(52px,9vw,110px)] text-primary-foreground leading-[0.95] tracking-wide mb-2 animate-fade-up-1">
+      <h1 className="font-display text-[clamp(44px,7vw,84px)] text-primary-foreground leading-[0.98] tracking-wide mb-2 animate-fade-up-1">
         LEARN.<br />
         <span className="text-primary">GROW.</span><br />
         <span className="text-accent">CONQUER.</span>
