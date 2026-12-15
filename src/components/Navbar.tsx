@@ -1,37 +1,41 @@
-const Navbar = () => (
-  <nav className="fixed top-[18px] left-1/2 -translate-x-1/2 z-50 w-[calc(100%-60px)] max-w-[1100px]">
-    <div className="bg-dark/[0.92] backdrop-blur-xl rounded-[60px] px-7 py-3 flex items-center justify-between border border-primary/25 shadow-[0_8px_32px_rgba(0,0,0,0.4)]">
-      <a href="#" className="flex items-center gap-2 no-underline">
-        <img src="https://i.postimg.cc/2L3jmbh5/Vedant-Mentors-App0.png" alt="Vedant Mentors" className="h-10 w-auto" />
-      </a>
-      <ul className="hidden md:flex gap-1 items-center list-none">
-        {[
-          { label: "Home", href: "#" },
-          { label: "Paid Courses", href: "#paid-courses" },
-          { label: "Free Resources", href: "#free-courses" },
-          { label: "YouTube", href: "#youtube" },
-          { label: "Connect", href: "#social" },
-        ].map((l) => (
-          <li key={l.label}>
-            <a
-              href={l.href}
-              className="text-white/75 no-underline text-[13px] font-medium px-4 py-[7px] rounded-[30px] transition-all duration-200 hover:bg-primary hover:text-primary-foreground"
-            >
-              {l.label}
-            </a>
-          </li>
-        ))}
-        <li>
-          <a
-            href="#contact"
-            className="bg-accent text-accent-foreground no-underline text-[13px] font-semibold px-5 py-2 rounded-[30px] transition-all duration-200 hover:bg-accent-dark"
-          >
-            Contact
-          </a>
-        </li>
-      </ul>
-    </div>
-  </nav>
-);
+import { useState } from "react";
+import { Menu, X } from "lucide-react";
+import { Button } from "@/components/ui/button";
+
+const links = [
+  { label: "Home", href: "/#home" },
+  { label: "Comparison", href: "/#comparison" },
+  { label: "Subjects", href: "/#subjects" },
+  { label: "Mentors", href: "/#faculty" },
+  { label: "Sampoorn 1-on-1", href: "/sampoorn-1on1" },
+  { label: "Supreme 2.0", href: "/supreme-batch" },
+  { label: "FAQs", href: "/#faq" },
+];
+
+const Navbar = () => {
+  const [open, setOpen] = useState(false);
+  return (
+    <nav className="fixed left-1/2 top-3 z-50 w-[calc(100%-24px)] max-w-[1140px] -translate-x-1/2 sm:top-4 sm:w-[calc(100%-40px)]">
+      <div className="flex items-center justify-between border border-primary/25 bg-dark/95 px-4 py-2.5 shadow-lg backdrop-blur-xl sm:px-6">
+        <a href="/#home" className="flex items-center no-underline">
+          <img src="https://i.postimg.cc/2L3jmbh5/Vedant-Mentors-App0.png" alt="Vedant Mentors" className="h-9 w-auto" />
+        </a>
+        <div className="hidden items-center gap-1 lg:flex">
+          {links.map((link) => <a key={link.href} href={link.href} className="rounded-full px-3 py-2 text-xs font-medium text-primary-foreground/75 transition hover:bg-primary/15 hover:text-primary">{link.label}</a>)}
+          <Button asChild size="sm" className="ml-2 rounded-full px-4">
+            <a href="/#book-session">Free Trial</a>
+          </Button>
+        </div>
+        <Button type="button" size="icon" variant="outline" className="lg:hidden" aria-label={open ? "Close navigation" : "Open navigation"} aria-expanded={open} onClick={() => setOpen(!open)}>
+          {open ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
+        </Button>
+      </div>
+      {open && <div className="mt-2 grid gap-1 border border-primary/25 bg-dark p-3 shadow-lg lg:hidden">
+        {links.map((link) => <a key={link.href} href={link.href} onClick={() => setOpen(false)} className="px-3 py-2 text-sm text-primary-foreground/80 hover:bg-primary/10">{link.label}</a>)}
+        <a href="/#book-session" onClick={() => setOpen(false)} className="px-3 py-2 text-sm font-semibold text-primary">Choose a mentor</a>
+      </div>}
+    </nav>
+  );
+};
 
 export default Navbar;
