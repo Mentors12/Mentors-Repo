@@ -1,0 +1,12 @@
+{
+  // Cloudflare Workers static-assets deployment for the Vite + React SPA.
+  // Build first (`bun run build` / `npm run build`), then `npx wrangler deploy` uploads ./dist.
+  // NOTE: "name" must match the Worker name shown in the Cloudflare dashboard.
+  "name": "mentors-repo",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    // Serve index.html for unknown paths so React Router routes work on refresh (no 404).
+    "not_found_handling": "single-page-application"
+  }
+}
